@@ -8,6 +8,8 @@ Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查�
 '''
 from launch import LaunchDescription
 from launch_ros.actions import Node
+from launch.actions import RegisterEventHandler
+from launch.event_handlers import OnProcessExit
 from ament_index_python.packages import get_package_share_path
 import os
 
@@ -112,6 +114,32 @@ def generate_launch_description():
     #     arguments=['-string', moveit_config.robot_description['robot_description'], '-x', '0.0', '-y', '0.0', '-z', '0.0'],
     # )
 
+    # move_group_node = IncludeLaunchDescription(
+    #     PythonLaunchDescriptionSource(os.path.join(str(robot_moveit2_config_path), 'launch', 'move_group.launch.py')),
+    #     launch_arguments={'use_sim_time': 'true'}.items()
+    # )
+
+    move_group_node = Node(
+        package="moveit_ros_move_group",
+        executable="move_group",
+        output="screen",
+        parameters=[
+            moveit_config.to_dict(),
+            {'use_sim_time': True},
+        ],
+    )
+
+    test_moveit_node = Node(
+        name="moveit_py",
+        package="fr3_commander_py",
+        executable="test_moveit",
+        output="both",
+        parameters=[
+            moveit_config.to_dict(),
+            {'use_sim_time': True}
+        ],
+    )
+
     joint_state_controller_spawner = Node(
         package="controller_manager",
         executable="spawner",
@@ -124,34 +152,26 @@ def generate_launch_description():
         arguments=["arm_controller"],
     )
     
-
-    move_group_node = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource(os.path.join(str(robot_moveit2_config_path), 'launch', 'move_group.launch.py')),
-        launch_arguments={'use_sim_time': 'true'}.items()
+    load_joint_state_broadcaster = RegisterEventHandler(
+        event_handler=OnProcessExit(
+            target_action=gazebo_sim_node,
+            on_exit=[joint_state_controller_spawner],
+        )
     )
 
-    # move_group_node = Node(
-    #     package="moveit_ros_move_group",
-    #     executable="move_group",
-    #     output="screen",
-    #     parameters=[
-    #         moveit_config.to_dict(),
-    #         {'use_sim_time': True},
-    #     ],
-    # )
+    load_arm_controller = RegisterEventHandler(
+        event_handler=OnProcessExit(
+            target_action=joint_state_controller_spawner, # 等上一个加载完再加载这个
+            on_exit=[arm_controller_spawner],
+        )
+    )
 
-    # test_moveit_node = Node(
-    #     name="moveit_py",
-    #     package="fr3_commander_py",
-    #     executable="test_moveit",
-    #     output="both",
-    #     parameters=[moveit_config.to_dict(),
-    #                 {'use_sim_time': True,
-    #                  "publish_robot_description_semantic": True,}],
-    # )
-
-
-
+    load_test_node = RegisterEventHandler(
+        event_handler=OnProcessExit(
+            target_action=arm_controller_spawner,
+            on_exit=[test_moveit_node],
+        )
+    )
 
     return LaunchDescription([
         gz_sim_launch,
@@ -160,8 +180,8 @@ def generate_launch_description():
         gazebo_sim_node,
         robot_state_publisher_node,
         rviz_node,
-        joint_state_controller_spawner,
-        arm_controller_spawner,
-        move_group_node,
-        # test_moveit_node,
+        # move_group_node,
+        load_joint_state_broadcaster,
+        load_arm_controller,
+        load_test_node,
     ])

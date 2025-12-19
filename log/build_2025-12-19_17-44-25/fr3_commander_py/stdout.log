@@ -1,0 +1,20 @@
+running egg_info
+writing ../build/fr3_commander_py/fr3_commander_py.egg-info/PKG-INFO
+writing dependency_links to ../build/fr3_commander_py/fr3_commander_py.egg-info/dependency_links.txt
+writing entry points to ../build/fr3_commander_py/fr3_commander_py.egg-info/entry_points.txt
+writing requirements to ../build/fr3_commander_py/fr3_commander_py.egg-info/requires.txt
+writing top-level names to ../build/fr3_commander_py/fr3_commander_py.egg-info/top_level.txt
+reading manifest file '../build/fr3_commander_py/fr3_commander_py.egg-info/SOURCES.txt'
+writing manifest file '../build/fr3_commander_py/fr3_commander_py.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying package.xml -> /home/a/zyj/FR3_Arm_Control/install/fr3_commander_py/share/fr3_commander_py
+running install_egg_info
+removing '/home/a/zyj/FR3_Arm_Control/install/fr3_commander_py/lib/python3.12/site-packages/fr3_commander_py-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../build/fr3_commander_py/fr3_commander_py.egg-info to /home/a/zyj/FR3_Arm_Control/install/fr3_commander_py/lib/python3.12/site-packages/fr3_commander_py-0.0.0-py3.12.egg-info
+running install_scripts
+Installing test_moveit script to /home/a/zyj/FR3_Arm_Control/install/fr3_commander_py/lib/fr3_commander_py
+writing list of installed files to '/home/a/zyj/FR3_Arm_Control/build/fr3_commander_py/install.log'
