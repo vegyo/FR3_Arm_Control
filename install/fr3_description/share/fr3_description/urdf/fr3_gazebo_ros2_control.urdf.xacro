@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<robot name="fr3" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="arm.xacro" />
+    <gazebo>
+        <joint name="virtual_joint" type="fixed">
+            <parent>world</parent>
+            <child>base_link</child>
+        </joint>
+        <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+            <parameters>$(find fr3_moveit2_config)/config/ros2_controllers.yaml</parameters>
+        </plugin>
+    </gazebo>
+    <xacro:include filename="fr3.ros2_control.xacro" />
+
+
+
+</robot>

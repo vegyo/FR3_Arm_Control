@@ -1,0 +1,47 @@
+[0.009s] Invoking command in '/home/a/zyj/FR3_Arm_Control/build/fr3_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/a/zyj/FR3_Arm_Control/install/fr3_commander_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/a/zyj/FR3_Arm_Control/build/fr3_description -- -j20 -l20
+[0.122s] Invoked command in '/home/a/zyj/FR3_Arm_Control/build/fr3_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/a/zyj/FR3_Arm_Control/install/fr3_commander_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/a/zyj/FR3_Arm_Control/build/fr3_description -- -j20 -l20
+[0.123s] Invoking command in '/home/a/zyj/FR3_Arm_Control/build/fr3_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/a/zyj/FR3_Arm_Control/install/fr3_commander_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/a/zyj/FR3_Arm_Control/build/fr3_description
+[0.129s] -- Install configuration: ""
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/urdf
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/urdf/fr3.ros2_control.xacro
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/urdf/fr3_gazebo_ros2_control.urdf.xacro
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/urdf/fr3.urdf.xacro
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/urdf/arm.xacro
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/urdf/fr3.srdf
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/rviz
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/rviz/urdf_config.rviz
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/launch
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/launch/display.launch.xml
+[0.129s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt/base_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt/shoulder_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt/wrist1_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt/forearm_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt/wrist2_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt/upperarm_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3_mt/wrist3_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3/base_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3/shoulder_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3/wrist1_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3/forearm_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3/wrist2_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3/upperarm_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/meshes/fr3/wrist3_link.STL
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/ament_index/resource_index/package_run_dependencies/fr3_description
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/ament_index/resource_index/parent_prefix_path/fr3_description
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/environment/ament_prefix_path.sh
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/environment/ament_prefix_path.dsv
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/environment/path.sh
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/environment/path.dsv
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/local_setup.bash
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/local_setup.sh
+[0.130s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/local_setup.zsh
+[0.131s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/local_setup.dsv
+[0.131s] -- Installing: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/package.dsv
+[0.131s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/ament_index/resource_index/packages/fr3_description
+[0.132s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/cmake/fr3_descriptionConfig.cmake
+[0.132s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/cmake/fr3_descriptionConfig-version.cmake
+[0.132s] -- Up-to-date: /home/a/zyj/FR3_Arm_Control/install/fr3_description/share/fr3_description/package.xml
+[0.139s] Invoked command in '/home/a/zyj/FR3_Arm_Control/build/fr3_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/a/zyj/FR3_Arm_Control/install/fr3_commander_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/a/zyj/FR3_Arm_Control/build/fr3_description

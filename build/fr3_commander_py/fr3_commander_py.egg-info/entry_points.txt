@@ -1,0 +1,2 @@
+[console_scripts]
+test_moveit = fr3_commander_py.test_moveit:main
